@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 25, "column": 0}, "map": {"version":3,"sources":["file:///home/johny-x/Documents/johny-x-site/src/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,0IAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}},
+    {"offset": {"line": 40, "column": 0}, "map": {"version":3,"sources":["file:///home/johny-x/Documents/johny-x-site/src/app/page.js"],"sourcesContent":["import fs from 'fs';\nimport path from 'path';\n\nexport const metadata = {\n  title: 'Ermias Dereje | Software Developer & Security Enthusiast',\n  description: 'Software Developer specializing in Flutter, Python, and Secure Development. BSc Software Engineering student at Addis Ababa University.',\n};\n\nexport default async function Home() {\n  const filePath = path.join(process.cwd(), 'public', 'index.html');\n  const html = fs.readFileSync(filePath, 'utf8');\n\n  return <div className=\"min-h-screen\" dangerouslySetInnerHTML={{ __html: html }} />;\n}\n"],"names":["metadata","title","description","Home","filePath","join","process","cwd","html","readFileSync","className","dangerouslySetInnerHTML","__html"],"mappings":";;;;;;;AAAA;AACA;;;;AAEO,MAAMA,WAAW;IACtBC,OAAO;IACPC,aAAa;AACf;AAEe,eAAeC;IAC5B,MAAMC,WAAW,4GAAI,CAACC,IAAI,CAACC,QAAQC,GAAG,IAAI,UAAU;IACpD,MAAMC,OAAO,wGAAE,CAACC,YAAY,CAACL,UAAU;IAEvC,qBAAO,8OAAC;QAAIM,WAAU;QAAeC,yBAAyB;YAAEC,QAAQJ;QAAK;;;;;;AAC/E"}}]
+}

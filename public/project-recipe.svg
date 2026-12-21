@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Recipe Browser Mobile App illustration">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14382c"/>
+      <stop offset="100%" stop-color="#0a1513"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="#07100e"/>
+  <!-- Grid background -->
+  <g stroke="#14382c" stroke-width="1" opacity="0.6">
+    <path d="M0 60h640M0 120h640M0 180h640M0 240h640M0 300h640"/>
+    <path d="M80 0v360M160 0v360M240 0v360M320 0v360M400 0v360M480 0v360M560 0v360"/>
+  </g>
+  <!-- Main Window -->
+  <rect x="50" y="35" width="540" height="290" rx="12" fill="#0a1513" stroke="#14382c" stroke-width="1.5"/>
+  <rect x="50" y="35" width="540" height="38" rx="12" fill="#0d1f1a"/>
+  <!-- Window controls -->
+  <circle cx="74" cy="54" r="5" fill="#e25c5c"/>
+  <circle cx="92" cy="54" r="5" fill="#e2b95c"/>
+  <circle cx="110" cy="54" r="5" fill="#34e29b"/>
+  <text x="135" y="59" fill="#8ba69b" font-family="'JetBrains Mono', monospace" font-size="12">Recipe Browser Mobile App · Flutter &amp; Dart</text>
+  <rect x="440" y="44" width="130" height="20" rx="4" fill="#14382c"/>
+  <text x="505" y="58" text-anchor="middle" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="10">TheMealDB API</text>
+
+  <!-- Left: Mobile Device Frame -->
+  <rect x="80" y="85" width="145" height="225" rx="16" fill="#060c0a" stroke="#34e29b" stroke-width="1.5"/>
+  <!-- Device Speaker & Cam -->
+  <rect x="125" y="93" width="55" height="4" rx="2" fill="#14382c"/>
+  <!-- Search input -->
+  <rect x="92" y="106" width="121" height="20" rx="5" fill="#0d1f1a" stroke="#14382c"/>
+  <text x="100" y="120" fill="#8ba69b" font-family="system-ui" font-size="9">🔍 Search meals...</text>
+  <!-- Category chips -->
+  <rect x="92" y="133" width="34" height="15" rx="4" fill="#34e29b"/>
+  <text x="109" y="144" text-anchor="middle" fill="#04100b" font-family="system-ui" font-size="8" font-weight="700">All</text>
+  <rect x="130" y="133" width="40" height="15" rx="4" fill="#14382c"/>
+  <text x="150" y="144" text-anchor="middle" fill="#8ba69b" font-family="system-ui" font-size="8">Pasta</text>
+  <rect x="174" y="133" width="39" height="15" rx="4" fill="#14382c"/>
+  <text x="193" y="144" text-anchor="middle" fill="#8ba69b" font-family="system-ui" font-size="8">Veg</text>
+
+  <!-- Recipe Mini Cards inside phone -->
+  <rect x="92" y="156" width="121" height="65" rx="6" fill="#0a1513" stroke="#14382c"/>
+  <rect x="97" y="161" width="111" height="32" rx="4" fill="#14382c"/>
+  <text x="152" y="181" text-anchor="middle" fill="#34e29b" font-family="system-ui" font-size="14">🍲</text>
+  <text x="97" y="206" fill="#dbe8e3" font-family="system-ui" font-size="9" font-weight="600">Spicy Arrabiata</text>
+  <text x="97" y="216" fill="#8ba69b" font-family="system-ui" font-size="7">Italian · 25 mins</text>
+
+  <rect x="92" y="228" width="121" height="65" rx="6" fill="#0a1513" stroke="#14382c"/>
+  <rect x="97" y="233" width="111" height="32" rx="4" fill="#14382c"/>
+  <text x="152" y="253" text-anchor="middle" fill="#34e29b" font-family="system-ui" font-size="14">🥗</text>
+  <text x="97" y="278" fill="#dbe8e3" font-family="system-ui" font-size="9" font-weight="600">Mediterranean Bowl</text>
+  <text x="97" y="288" fill="#8ba69b" font-family="system-ui" font-size="7">Salad · 15 mins</text>
+
+  <!-- Right: Architecture & API Service Spec -->
+  <rect x="250" y="85" width="315" height="225" rx="8" fill="#08120f" stroke="#14382c"/>
+  <text x="270" y="112" fill="#8ba69b" font-family="system-ui, sans-serif" font-size="11">Architecture &amp; Service Layer</text>
+
+  <!-- Spec blocks -->
+  <rect x="270" y="128" width="275" height="42" rx="6" fill="#0a1513" stroke="#14382c"/>
+  <text x="285" y="146" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="11">3 REST Endpoints Integrated</text>
+  <text x="285" y="161" fill="#8ba69b" font-family="system-ui" font-size="10">Categories, Filter Meals, Detailed Recipe Info &amp; Video</text>
+
+  <rect x="270" y="180" width="275" height="42" rx="6" fill="#0a1513" stroke="#14382c"/>
+  <text x="285" y="198" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="11">Typed Models &amp; Error Handling</text>
+  <text x="285" y="213" fill="#8ba69b" font-family="system-ui" font-size="10">10-second timeout, no-internet fallback &amp; API resilience</text>
+
+  <rect x="270" y="232" width="275" height="42" rx="6" fill="#0a1513" stroke="#14382c"/>
+  <text x="285" y="250" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="11">Interactive Media &amp; url_launcher</text>
+  <text x="285" y="265" fill="#8ba69b" font-family="system-ui" font-size="10">Direct YouTube video tutorial and web source launcher</text>
+
+  <text x="270" y="297" fill="#8ba69b" font-family="'JetBrains Mono', monospace" font-size="9">Flutter · Dart · State Management · REST API</text>
+</svg>

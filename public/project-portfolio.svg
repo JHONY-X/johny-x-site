@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Developer Portfolio Website illustration">
+  <rect width="640" height="360" fill="#07100e"/>
+  <!-- Grid background -->
+  <g stroke="#14382c" stroke-width="1" opacity="0.6">
+    <path d="M0 60h640M0 120h640M0 180h640M0 240h640M0 300h640"/>
+    <path d="M80 0v360M160 0v360M240 0v360M320 0v360M400 0v360M480 0v360M560 0v360"/>
+  </g>
+  <!-- Main Window -->
+  <rect x="50" y="35" width="540" height="290" rx="12" fill="#0a1513" stroke="#14382c" stroke-width="1.5"/>
+  <rect x="50" y="35" width="540" height="38" rx="12" fill="#0d1f1a"/>
+  <!-- Window controls -->
+  <circle cx="74" cy="54" r="5" fill="#e25c5c"/>
+  <circle cx="92" cy="54" r="5" fill="#e2b95c"/>
+  <circle cx="110" cy="54" r="5" fill="#34e29b"/>
+  <text x="135" y="59" fill="#8ba69b" font-family="'JetBrains Mono', monospace" font-size="12">Developer Showcase · Next.js &amp; Modern Web</text>
+  <rect x="440" y="44" width="130" height="20" rx="4" fill="#14382c"/>
+  <text x="505" y="58" text-anchor="middle" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="10">LIVE &amp; FAST</text>
+
+  <!-- Left Editor Pane -->
+  <rect x="75" y="85" width="280" height="225" rx="8" fill="#060c0a" stroke="#14382c"/>
+  <text x="95" y="112" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="11">const developer = {</text>
+  <text x="110" y="132" fill="#dbe8e3" font-family="'JetBrains Mono', monospace" font-size="11">name: <tspan fill="#34e29b">"Ermias Dereje"</tspan>,</text>
+  <text x="110" y="152" fill="#dbe8e3" font-family="'JetBrains Mono', monospace" font-size="11">role: <tspan fill="#34e29b">"Software Developer"</tspan>,</text>
+  <text x="110" y="172" fill="#dbe8e3" font-family="'JetBrains Mono', monospace" font-size="11">focus: [<tspan fill="#34e29b">"Flutter"</tspan>, <tspan fill="#34e29b">"Python"</tspan>, <tspan fill="#34e29b">"Security"</tspan>],</text>
+  <text x="110" y="192" fill="#dbe8e3" font-family="'JetBrains Mono', monospace" font-size="11">certified: <tspan fill="#5cf0b4">"GTST v2 (Distinction)"</tspan>,</text>
+  <text x="110" y="212" fill="#dbe8e3" font-family="'JetBrains Mono', monospace" font-size="11">location: <tspan fill="#34e29b">"Addis Ababa, ET"</tspan>,</text>
+  <text x="110" y="232" fill="#dbe8e3" font-family="'JetBrains Mono', monospace" font-size="11">availableForInternship: <tspan fill="#5cf0b4">true</tspan></text>
+  <text x="95" y="252" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="11">};</text>
+  <text x="95" y="280" fill="#8ba69b" font-family="'JetBrains Mono', monospace" font-size="10">$ next build --status=ready ■</text>
+
+  <!-- Right Terminal / Preview Pane -->
+  <rect x="370" y="85" width="195" height="225" rx="8" fill="#08120f" stroke="#14382c"/>
+  <rect x="385" y="102" width="165" height="26" rx="5" fill="#14382c"/>
+  <text x="395" y="119" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="10">✓ SEO &amp; Schema</text>
+
+  <rect x="385" y="136" width="165" height="26" rx="5" fill="#14382c"/>
+  <text x="395" y="153" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="10">✓ 100% Responsive</text>
+
+  <rect x="385" y="170" width="165" height="26" rx="5" fill="#14382c"/>
+  <text x="395" y="187" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="10">✓ Direct CV Access</text>
+
+  <rect x="385" y="204" width="165" height="26" rx="5" fill="#14382c"/>
+  <text x="395" y="221" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="10">✓ Verified GitHub Repos</text>
+
+  <text x="385" y="270" fill="#8ba69b" font-family="'JetBrains Mono', monospace" font-size="9">Designed for speed, clarity and reliability</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Smart Expense Tracker project illustration">
+  <defs>
+    <linearGradient id="expGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34e29b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#34e29b" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34e29b"/>
+      <stop offset="100%" stop-color="#5cf0b4"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="#07100e"/>
+  <!-- Grid background -->
+  <g stroke="#14382c" stroke-width="1" opacity="0.6">
+    <path d="M0 60h640M0 120h640M0 180h640M0 240h640M0 300h640"/>
+    <path d="M80 0v360M160 0v360M240 0v360M320 0v360M400 0v360M480 0v360M560 0v360"/>
+  </g>
+  <!-- Main Window -->
+  <rect x="50" y="35" width="540" height="290" rx="12" fill="#0a1513" stroke="#14382c" stroke-width="1.5"/>
+  <rect x="50" y="35" width="540" height="38" rx="12" fill="#0d1f1a"/>
+  <!-- Window controls -->
+  <circle cx="74" cy="54" r="5" fill="#e25c5c"/>
+  <circle cx="92" cy="54" r="5" fill="#e2b95c"/>
+  <circle cx="110" cy="54" r="5" fill="#34e29b"/>
+  <text x="135" y="59" fill="#8ba69b" font-family="'JetBrains Mono', monospace" font-size="12">Smart Expense Tracker · Flutter &amp; Firestore</text>
+  <rect x="440" y="44" width="130" height="20" rx="4" fill="#14382c"/>
+  <text x="505" y="58" text-anchor="middle" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="10">RBAC: ADMIN</text>
+
+  <!-- Left Column: Metrics & Chart -->
+  <rect x="75" y="90" width="230" height="95" rx="8" fill="#08120f" stroke="#14382c"/>
+  <text x="95" y="112" fill="#8ba69b" font-family="system-ui, sans-serif" font-size="11">Total Monthly Budget</text>
+  <text x="95" y="142" fill="#dbe8e3" font-family="'Space Grotesk', system-ui" font-weight="700" font-size="24">$4,850.00</text>
+  <text x="95" y="166" fill="#34e29b" font-family="'JetBrains Mono', monospace" font-size="10">▲ 14.8% savings · Hive cached</text>
+
+  <!-- Expense Trend Wave -->
+  <rect x="75" y="200" width="230" height="105" rx="8" fill="#08120f" stroke="#14382c"/>
+  <text x="95" y="222" fill="#8ba69b" font-family="system-ui, sans-serif" font-size="11">Expense Analytics</text>
+  <path d="M95 285 Q130 240, 160 260 T220 230 T285 245 L285 290 L95 290 Z" fill="url(#expGrad)"/>
+  <path d="M95 285 Q130 240, 160 260 T220 230 T285 245" fill="none" stroke="#34e29b" stroke-width="2.5"/>
+
+  <!-- Right Column: Transactions & Categories -->
+  <rect x="325" y="90" width="240" height="215" rx="8" fill="#08120f" stroke="#14382c"/>
+  <text x="345" y="114" fill="#8ba69b" font-family="system-ui, sans-serif" font-size="11">Recent Transactions</text>
+
+  <!-- Item 1 -->
+  <circle cx="360" cy="140" r="14" fill="#14382c"/>
+  <text x="360" y="144" text-anchor="middle" fill="#34e29b" font-family="system-ui" font-size="12">💻</text>
+  <text x="385" y="137" fill="#dbe8e3" font-family="system-ui" font-size="12" font-weight="500">Cloud Services</text>
+  <text x="385" y="152" fill="#8ba69b" font-family="'JetBrains Mono', monospace" font-size="9">Firestore Sync · Today</text>
+  <text x="545" y="142" text-anchor="end" fill="#dbe8e3" font-family="'JetBrains Mono', monospace" font-size="12">-$45.00</text>
+
+  <!-- Item 2 -->
+  <circle cx="360" cy="180" r="14" fill="#14382c"/>
+  <text x="360" y="184" text-anchor="middle" fill="#34e29b" font-family="system-ui" font-size="12">📚</text>
+  <text x="385" y="177" fill="#dbe8e3" font-family="system-ui" font-size="12" font-weight="500">Tech Books &amp; Labs</text>
+  <text x="385" y="192" fill="#8ba69b" font-family="'JetBrains Mono', monospace" font-size="9">Security Testing</text>
+  <text x="545" y="182" text-anchor="end" fill="#dbe8e3" font-family="'JetBrains Mono', monospace" font-size="12">-$89.50</text>
+
+  <!-- Item 3 -->
+  <circle cx="360" cy="220" r="14" fill="#14382c"/>
+  <text x="360" y="224" text-anchor="middle" fill="#34e29b" font-family="system-ui" font-size="12">☕</text>
+  <text x="385" y="217" fill="#dbe8e3" font-family="system-ui" font-size="12" font-weight="500">Workspace / Coffee</text>
+  <text x="385" y="232" fill="#8ba69b" font-family="'JetBrains Mono', monospace" font-size="9">Addis Ababa</text>
+  <text x="545" y="222" text-anchor="end" fill="#dbe8e3" font-family="'JetBrains Mono', monospace" font-size="12">-$12.00</text>
+
+  <!-- Category Bars -->
+  <rect x="345" y="255" width="200" height="6" rx="3" fill="#14382c"/>
+  <rect x="345" y="255" width="135" height="6" rx="3" fill="url(#barGrad)"/>
+  <text x="345" y="280" fill="#8ba69b" font-family="'JetBrains Mono', monospace" font-size="10">Offline-First Hive Caching · Dark/Light Mode</text>
+</svg>
